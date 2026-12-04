@@ -1,11 +1,14 @@
-def enter_forest():
+def enter_forest(weapon: str):
     print("You enter the forest")
     print("A very big and angry troll appears front of you!")
 
     choice = input("Do you want to fight? (yes/no):")
 
     if(choice == "yes"):
-        print("You fight the troll and your ass is kicked!")
+        if weapon == "sword":
+            print("You win")
+        else:
+            print("You fight the troll and your ass is kicked!")
     else:
         print("You escape back to village.")
 
