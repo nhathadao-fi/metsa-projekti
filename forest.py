@@ -1,4 +1,4 @@
-def enter_forest(weapon: str):
+def enter_forest(weapon = ""):
     print("You enter the forest")
     print("A very big and angry troll appears front of you!")
 
